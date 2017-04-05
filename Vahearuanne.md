@@ -1,4 +1,4 @@
-# Vahearuanne
+#  Vahearuanne
 
 ##User storyd on jagatud taskideks:
 Esimesel iteratsionnil meie eesmärk on veebileht, mis sisaldab peaaegu kõik lehed. HTML,CSS ja kasutasime Javascripti kaardi jaoks.
