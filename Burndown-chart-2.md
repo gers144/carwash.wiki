@@ -1,0 +1,1 @@
+![Burndown chart 2](https://www.upload.ee/image/6896769/burndown_graafik_2.png)
