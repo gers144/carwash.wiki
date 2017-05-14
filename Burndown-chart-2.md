@@ -1,1 +1,1 @@
-![Burndown chart 2](https://www.upload.ee/image/6896769/burndown_graafik_2.png)
+![](http://apps.vanpuffelen.net/charts/burndown.jsp?days=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16&work=125,112,104,103,95,85,80,70,70,65,45)
